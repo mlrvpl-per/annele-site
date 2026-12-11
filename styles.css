@@ -71,3 +71,10 @@ h2 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; font-s
 .prose p { margin: 0 0 14px; }
 .prose ul { margin: 0 0 14px; padding-left: 22px; }
 .prose li { margin-bottom: 10px; }
+
+/* Home feature block */
+.feature { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 22px; margin: 0 0 8px; }
+.feature img { width: 300px; max-width: 100%; height: auto; border-radius: 8px; }
+.feature div { flex: 1 1 280px; }
+.feature h2 { margin: 0 0 8px; }
+.feature p { margin: 0 0 10px; }
