@@ -99,3 +99,10 @@ main > .apn { margin-top: -40px; margin-bottom: 28px; }
 .about img { display: block; width: 100%; height: 240px; object-fit: cover; border-radius: 6px; }
 .about h2 { margin: 16px 0 10px; }
 .about p { margin: 0 0 12px; }
+
+/* About Our Kids */
+.kids { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--sun); border-radius: 8px; padding: 20px 22px; margin-top: 32px; }
+.kids h2 { margin: 0 0 16px; }
+.kids-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.kids-photos img { display: block; width: 100%; height: 240px; object-fit: cover; border-radius: 6px; }
+.photo-slot { height: 240px; display: flex; align-items: center; justify-content: center; border: 2px dashed var(--line); border-radius: 6px; color: var(--muted); font-size: 15px; background: var(--paper); }
