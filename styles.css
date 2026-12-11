@@ -25,8 +25,8 @@ a:hover { color: var(--sun); }
 /* Header */
 .site-header { background: var(--dusk); color: #fff; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
-.brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; }
-.brand img { width: 92px; height: 44px; object-fit: cover; border-radius: 6px; border: 1px solid rgba(255,255,255,.25); }
+.site-brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; }
+.site-brand img { width: 92px; height: 44px; object-fit: cover; border-radius: 6px; border: 1px solid rgba(255,255,255,.25); }
 .brand-name { font-family: Georgia, "Times New Roman", serif; font-size: 22px; line-height: 1.2; }
 .brand-sub { display: block; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #e9b88f; }
 .nav { display: flex; flex-wrap: wrap; gap: 4px; }
@@ -35,19 +35,19 @@ a:hover { color: var(--sun); }
 .nav a.current { background: var(--sun); color: #fff; }
 
 /* Hero */
-.hero { position: relative; overflow: hidden; background: var(--dusk); color: #fff; }
-.hero::before { content: ""; position: absolute; inset: -40px; background: url("images/sunset-dog.jpg") center / cover no-repeat; filter: blur(22px) brightness(.75); }
-.hero .wrap { position: relative; display: flex; align-items: center; gap: 36px; flex-wrap: wrap; padding-top: 56px; padding-bottom: 56px; }
-.hero-text { flex: 1 1 320px; }
-.hero h1 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; font-size: 40px; line-height: 1.15; margin: 0 0 12px; }
-.hero p { margin: 0; font-size: 19px; color: #fbe9d9; max-width: 34em; }
-.hero-photo { flex: 0 0 auto; margin: 0; }
-.hero-photo img { display: block; width: 346px; max-width: 100%; height: auto; border-radius: 8px; border: 3px solid rgba(255,255,255,.85); box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+.home-hero { position: relative; overflow: hidden; background: var(--dusk); color: #fff; }
+.home-hero::before { content: ""; position: absolute; inset: -40px; background: url("images/sunset-dog.jpg") center / cover no-repeat; filter: blur(22px) brightness(.75); }
+.home-hero .wrap { position: relative; display: flex; align-items: center; gap: 36px; flex-wrap: wrap; padding-top: 56px; padding-bottom: 56px; }
+.home-hero-text { flex: 1 1 320px; }
+.home-hero h1 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; font-size: 40px; line-height: 1.15; margin: 0 0 12px; }
+.home-hero p { margin: 0; font-size: 19px; color: #fbe9d9; max-width: 34em; }
+.home-hero-photo { flex: 0 0 auto; margin: 0; }
+.home-hero-photo img { display: block; width: 346px; max-width: 100%; height: auto; border-radius: 8px; border: 3px solid rgba(255,255,255,.85); box-shadow: 0 10px 30px rgba(0,0,0,.45); }
 
 /* Content */
 main { padding: 40px 0 56px; }
 h1.page-title { font-family: Georgia, "Times New Roman", serif; font-weight: normal; font-size: 34px; margin: 0 0 8px; }
-.lead { color: var(--muted); font-size: 19px; margin: 0 0 28px; max-width: 40em; }
+.page-lead { color: var(--muted); font-size: 19px; margin: 0 0 28px; max-width: 40em; }
 h2 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; font-size: 24px; margin: 36px 0 12px; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin: 20px 0; }
 .card { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--sun); border-radius: 8px; padding: 18px 20px; }
@@ -61,8 +61,8 @@ h2 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; font-s
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 22px 0 36px; }
 
 @media (max-width: 640px) {
-  .hero h1 { font-size: 30px; }
-  .hero .wrap { padding-top: 36px; padding-bottom: 36px; }
+  .home-hero h1 { font-size: 30px; }
+  .home-hero .wrap { padding-top: 36px; padding-bottom: 36px; }
   .nav a { padding: 6px 9px; }
 }
 
@@ -73,8 +73,22 @@ h2 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; font-s
 .prose li { margin-bottom: 10px; }
 
 /* Home feature block */
-.feature { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 22px; margin: 0 0 8px; }
-.feature img { width: 300px; max-width: 100%; height: auto; border-radius: 8px; }
-.feature div { flex: 1 1 280px; }
-.feature h2 { margin: 0 0 8px; }
-.feature p { margin: 0 0 10px; }
+.home-feature { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 22px; margin: 0 0 8px; }
+.home-feature img { width: 300px; max-width: 100%; height: auto; border-radius: 8px; }
+.home-feature div { flex: 1 1 280px; }
+.home-feature h2 { margin: 0 0 8px; }
+.home-feature p { margin: 0 0 10px; }
+
+/* Writing list */
+.articles { list-style: none; padding: 0; margin: 0 0 20px; border-top: 1px solid var(--line); }
+.articles li { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.articles a { text-decoration: none; font-weight: 600; }
+.articles a:hover { text-decoration: underline; }
+.articles .date { color: var(--muted); font-size: 14px; white-space: nowrap; }
+.button { display: inline-block; background: var(--sun); color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 8px; font-weight: 600; }
+.button:hover { background: var(--sun-dark); color: #fff; }
+
+/* Two lists side by side */
+.two-col { max-width: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 40px; }
+.two-col h2 { margin-top: 12px; }
+main > .apn { margin-top: -40px; margin-bottom: 28px; }
