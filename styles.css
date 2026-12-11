@@ -65,3 +65,9 @@ h2 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; font-s
   .hero .wrap { padding-top: 36px; padding-bottom: 36px; }
   .nav a { padding: 6px 9px; }
 }
+
+/* Long-form text */
+.prose { max-width: 44em; }
+.prose p { margin: 0 0 14px; }
+.prose ul { margin: 0 0 14px; padding-left: 22px; }
+.prose li { margin-bottom: 10px; }
