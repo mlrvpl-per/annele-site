@@ -20,6 +20,14 @@
   .app-cta a { display: inline-block; background: #0f3d72; color: #fff; text-decoration: none; padding: 11px 20px; border-radius: 8px; font-weight: 600; }
   .app-cta a:hover { background: #0a2e57; color: #fff; }
   .app-cta small { display: block; margin-top: 8px; color: #626972; font-size: 13px; }
+  .install { background: #fff; border: 1px solid #d7dde3; border-radius: 12px; padding: 18px 22px 16px; margin: 8px 0 28px; }
+  .install h2 { font-size: 15px; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 12px; color: #0f3d72; }
+  .install ol { list-style: none; margin: 0; padding: 0; }
+  .install li { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin: 0 0 12px; color: #4f5a66; }
+  .install .step { font-weight: 600; color: #142232; min-width: 4.2em; }
+  .install a { display: inline-block; background: #0f3d72; color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 8px; font-weight: 600; }
+  .install a:hover { background: #0a2e57; color: #fff; }
+  .install small { display: block; color: #626972; font-size: 13px; }
   @media (max-width: 720px) { .apps { grid-template-columns: 1fr; } }
   </style>
 </head>
@@ -44,6 +52,14 @@
     <div class="wrap">
       <h1 class="page-title">&Aring;pen Apps</h1>
       <p class="page-lead">Two apps I built for myself and now share: one for notes, one for internet radio. Both are free to try through Apple&rsquo;s TestFlight.</p>
+      <section class="install" aria-label="How to install">
+        <h2>How to install</h2>
+        <ol>
+          <li><span class="step">Step 1</span> <a href="https://apps.apple.com/app/testflight/id899247664" target="_blank" rel="noopener noreferrer">Install TestFlight</a> <span>Apple&rsquo;s free app for trying new apps. Needed once; skip this if you already have it.</span></li>
+          <li><span class="step">Step 2</span> <a href="https://testflight.apple.com/join/VXjsPPfQ" target="_blank" rel="noopener noreferrer">Install &Aring;penNote</a> <a href="https://testflight.apple.com/join/MSR92SRW" target="_blank" rel="noopener noreferrer">Install &Aring;penRadio</a></li>
+        </ol>
+        <small>Do both steps on the Mac, iPhone or iPad you want the app on. If TestFlight asks for a code, close it, come back to this page and tap step 2 again.</small>
+      </section>
       <div class="apps">
         <section class="app">
           <img src="images/apennote-feature.jpg?v=2" width="1100" height="1100" alt="&Aring;penNote: a note editor for your files. WYSIWYG editing for Markdown and DOCX; embed images in either DOCX or MD notes; supports iCloud, OneDrive and Google Drive; convert between MD and DOCX on Mac; sidebar for Mac, file picker for iOS; foldable sections on all notes; no ads.">
